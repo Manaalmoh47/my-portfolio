@@ -1,61 +1,79 @@
-<!DOCTYPE html>
 <html lang="so">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio-kayga</title>
-    <style>body {
-            font-family: 'Segoe UI', sans-serif;
-            background-color: #0d1117;
-            color: #c9d1d9;
-            margin: 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            height: 100vh;
-            text-align: center;
+    <title>Portfolio-kayga | Manaal</title>
+    <style>:root {
+            --bg-color: #0d1117;
+            --card-bg: #161b22;
+            --accent-color: #58a6ff;
+            --text-color: #c9d1d9;
+            --btn-color: #238636;
         }
 
-        .container {
-            background-color: #161b22;
-            padding: 50px;
-            border-radius: 20px;
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .portfolio-card {
+            background-color: var(--card-bg);
+            padding: 40px;
+            border-radius: 15px;
             border: 1px solid #30363d;
+            text-align: center;
             box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            max-width: 400px;
         }
 
         h1 {
-            color: #58a6ff;
+            color: var(--accent-color);
             margin-bottom: 10px;
         }
 
         p {
-            font-size: 1.2rem;
+            line-height: 1.6;
             margin-bottom: 25px;
         }
 
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
         .btn {
-            background-color: #238636;
+            background-color: var(--btn-color);
             color: white;
-            padding: 12px 25px;
+            padding: 12px;
             text-decoration: none;
             border-radius: 6px;
             font-weight: bold;
-            transition: 0.3s;
+            transition: 0.3s ease;
         }
 
         .btn:hover {
-            background-color: #2ea043;
+            opacity: 0.8;
+            transform: translateY(-2px);
         }
     </style>
 </head>
 <body>
 
-    <div class="container">
-        <h1>Haye, Waxaan ahay Manaal</h1>
-        <p>Kani waa portfolio-kayga rasmiga ah ee GitHub.</p>
-        <a href="https://github.com/Manaalmoh47" class="btn">Arag Profile-kayga</a>
+    <div class="portfolio-card">
+        <h1>Manaal Mohamed</h1>
+        <p>Ku soo dhawaaw portfolio-kayga! Waxaan ahay developer jecel barashada farsamada weebka iyo nashqadaynta CSS.</p>
+        
+        <div class="links">
+            <a href="https://github.com/Manaalmoh47" class="btn">Arag Profile-kayga GitHub</a>
+            <a href="#" class="btn" style="background-color: #21262d; border: 1px solid #30363d;">Mashaariicdayda</a>
+        </div>
     </div>
 
 </body>
